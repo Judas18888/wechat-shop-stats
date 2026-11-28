@@ -1,0 +1,11 @@
+# 早期草稿/原始抓取缓存（已被 scripts/wechat_shop_stats.py 取代）
+q*.json
+analyze.py
+gen_report.py
+/report.html
+/analysis.json
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
