@@ -1,9 +1,9 @@
 {
-  "total_unique": 1432,
-  "total_core": 1432,
+  "total_unique": 1440,
+  "total_core": 1440,
   "relevance_dist": {
-    "core_sales": 386,
-    "core_general": 1046
+    "core_sales": 389,
+    "core_general": 1051
   },
   "by_year": {
     "2014": 3,
@@ -18,7 +18,7 @@
     "2023": 68,
     "2024": 69,
     "2025": 72,
-    "2026": 538
+    "2026": 546
   },
   "by_year_core": {
     "2014": 3,
@@ -33,7 +33,7 @@
     "2023": 68,
     "2024": 69,
     "2025": 72,
-    "2026": 538
+    "2026": 546
   },
   "by_updated_core": {
     "2014": 2,
@@ -48,37 +48,37 @@
     "2023": 69,
     "2024": 79,
     "2025": 106,
-    "2026": 695
+    "2026": 703
   },
   "lang_core": {
-    "JavaScript": 623,
-    "Unknown": 270,
-    "Java": 155,
+    "JavaScript": 627,
+    "Unknown": 269,
+    "Java": 157,
     "Vue": 121,
+    "PHP": 53,
     "TypeScript": 53,
     "Python": 52,
-    "PHP": 52,
-    "HTML": 41,
+    "HTML": 42,
     "CSS": 16,
     "Go": 14,
     "PLpgSQL": 7,
     "SCSS": 6
   },
   "query_totals": {
-    "微信小店": 838,
+    "微信小店": 846,
     "视频号小店": 36,
     "微信小店 API": 6,
     "微信小店 销售": 2,
     "微信小店 数据": 6,
     "微信小店 sdk": 9,
-    "wechat shop": 606,
+    "wechat shop": 607,
     "weixin 小店": 11
   },
   "is_full": true,
   "top_core": [
     {
       "name": "Dujltqzv/Some-Many-Books",
-      "stars": 27326,
+      "stars": 27588,
       "lang": null,
       "url": "https://github.com/Dujltqzv/Some-Many-Books",
       "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
@@ -87,7 +87,7 @@
     },
     {
       "name": "EastWorld/wechat-app-mall",
-      "stars": 21974,
+      "stars": 21979,
       "lang": "JavaScript",
       "url": "https://github.com/EastWorld/wechat-app-mall",
       "desc": "微信小程序商城，微信小程序微店",
@@ -96,7 +96,7 @@
     },
     {
       "name": "crmeb/CRMEB",
-      "stars": 9514,
+      "stars": 9520,
       "lang": "PHP",
       "url": "https://github.com/crmeb/CRMEB",
       "desc": "🔥CRMEB开源商城免费开源多语言商城系统，Tp6框架商城，系统可商用；包含小程序商城、H5商城、公众号商城、PC商城、App，支持分销、拼团、砍价、秒杀、优惠券、积分、会员等级、小程序直播、页面DIY，前后端分离，方便二开，更有详细使用文",
@@ -105,7 +105,7 @@
     },
     {
       "name": "DropsDevopsOrg/ECommerceCrawlers",
-      "stars": 5829,
+      "stars": 5836,
       "lang": "Python",
       "url": "https://github.com/DropsDevopsOrg/ECommerceCrawlers",
       "desc": "实战🐍多种网站、电商数据爬虫🕷。包含🕸：淘宝商品、微信公众号、大众点评、企查查、招聘网站、闲鱼、阿里任务、博客园、微博、百度贴吧、豆瓣电影、包图网、全景网、豆瓣音乐、某省药监局、搜狐新闻、机器学习文本采集、fofa资产采集、汽车之家、国家统",
@@ -114,7 +114,7 @@
     },
     {
       "name": "cirosantilli/x86-bare-metal-examples",
-      "stars": 5492,
+      "stars": 5496,
       "lang": "Assembly",
       "url": "https://github.com/cirosantilli/x86-bare-metal-examples",
       "desc": "Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 and real h",
@@ -123,7 +123,7 @@
     },
     {
       "name": "fecshop/yii2_fecshop",
-      "stars": 5258,
+      "stars": 5255,
       "lang": "PHP",
       "url": "https://github.com/fecshop/yii2_fecshop",
       "desc": "yii2 ( PHP ) fecmall（fecshop） core code used for ecommerce shop 多语言多货币多入口的开源电商 B2C 商城，支持移动端vue, app, html5，微信小程序微店，微信小程序",
@@ -132,7 +132,7 @@
     },
     {
       "name": "cs-lazy-tools/ChatGPT-On-CS",
-      "stars": 4690,
+      "stars": 4717,
       "lang": "TypeScript",
       "url": "https://github.com/cs-lazy-tools/ChatGPT-On-CS",
       "desc": "拼多多、千牛、抖店 AI 客服机器人：自动回复客户咨询、商品答疑、售后申诉处理，支持微信、小红书、京东、抖音、B站、微博等多平台统一接待；可接入 DeepSeek / 通义千问 等大模型，支持自有知识库定制。",
@@ -141,7 +141,7 @@
     },
     {
       "name": "cirosantilli/china-dictatorship",
-      "stars": 3404,
+      "stars": 3418,
       "lang": "HTML",
       "url": "https://github.com/cirosantilli/china-dictatorship",
       "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 ",
@@ -159,7 +159,7 @@
     },
     {
       "name": "gongfuxiang/shopxo",
-      "stars": 3373,
+      "stars": 3375,
       "lang": "JavaScript",
       "url": "https://github.com/gongfuxiang/shopxo",
       "desc": "ShopXO企业级免费开源商城系统，可视化DIY拖拽装修、包含PC、H5、多端小程序(微信+支付宝+百度+头条&抖音+QQ+快手)、APP、多仓库、多商户、多门店、IM客服，进销存遵循MIT开源协议发布、基于ThinkPHP8框架研发",
@@ -168,7 +168,7 @@
     },
     {
       "name": "crmeb/crmeb_java",
-      "stars": 3097,
+      "stars": 3100,
       "lang": "Vue",
       "url": "https://github.com/crmeb/crmeb_java",
       "desc": "Java商城 免费 开源 CRMEB商城JAVA版，SpringBoot + Maven + Swagger + Mybatis Plus + Redis + Uniapp +Vue+elementUI 包含移动端、小程序、PC后台、Api",
@@ -177,7 +177,7 @@
     },
     {
       "name": "iamdarcy/hioshop-miniprogram",
-      "stars": 2635,
+      "stars": 2634,
       "lang": "JavaScript",
       "url": "https://github.com/iamdarcy/hioshop-miniprogram",
       "desc": "微信小程序商城，开源免费商用，海风小店",
@@ -186,7 +186,7 @@
     },
     {
       "name": "tigshop/Tigshop",
-      "stars": 2543,
+      "stars": 2531,
       "lang": "PLpgSQL",
       "url": "https://github.com/tigshop/Tigshop",
       "desc": "🔥🔥🔥100%开源的企业级商城系统源码下载，使用最新前沿技术栈，同时支持java、php版本，基于SpringBoot3+Vue3+Ts，支持H5、微信小程序、公众号、IOS、安卓、鸿蒙等多端，高性能高并发，极易二次开发。标准版支持PC/移",
@@ -195,7 +195,7 @@
     },
     {
       "name": "gege-circle/.github",
-      "stars": 2158,
+      "stars": 2171,
       "lang": null,
       "url": "https://github.com/gege-circle/.github",
       "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for G",
@@ -213,7 +213,7 @@
     },
     {
       "name": "qiutongxue/oba-live-tool",
-      "stars": 1863,
+      "stars": 1877,
       "lang": "TypeScript",
       "url": "https://github.com/qiutongxue/oba-live-tool",
       "desc": "直播带货工具，支持平台：抖音小店、巨量百应、抖音团购、小红书、视频号、快手小店、淘宝",
@@ -222,7 +222,7 @@
     },
     {
       "name": "fushengqian/fuint",
-      "stars": 1817,
+      "stars": 1820,
       "lang": "Java",
       "url": "https://github.com/fushengqian/fuint",
       "desc": "fuint会员营销系统是基于Java开发，集线上商城、线下门店收银管理与会员营销的系统，整合POS收银、二级分销、大转盘抽奖、线上积分商城等营销功能，支持小程序H5商城。具有会员分享奖励、优惠券、预存卡、实体卡、次卡、储值卡、电子券、会员积",
@@ -240,7 +240,7 @@
     },
     {
       "name": "iamdarcy/hioshop-admin",
-      "stars": 908,
+      "stars": 907,
       "lang": "Vue",
       "url": "https://github.com/iamdarcy/hioshop-admin",
       "desc": "海风小店,开源商城,微信小程序商城管理后台,后台管理,VUE",
@@ -249,7 +249,7 @@
     },
     {
       "name": "ruiyong-lee/weapp-vue-eggjs-shop-demo",
-      "stars": 903,
+      "stars": 902,
       "lang": "JavaScript",
       "url": "https://github.com/ruiyong-lee/weapp-vue-eggjs-shop-demo",
       "desc": "商城、商店批发或零售，pc管理端 + 微信小程序 + 后端服务",
@@ -258,7 +258,7 @@
     },
     {
       "name": "iamdarcy/hioshop-server",
-      "stars": 832,
+      "stars": 831,
       "lang": "JavaScript",
       "url": "https://github.com/iamdarcy/hioshop-server",
       "desc": "海风小店，开源商城，微信小程序商城服务器端",
@@ -276,7 +276,7 @@
     },
     {
       "name": "justoneapi/data-api",
-      "stars": 613,
+      "stars": 615,
       "lang": "JavaScript",
       "url": "https://github.com/justoneapi/data-api",
       "desc": "Just One API - 数据接口服务: 接口,小红书,Xiaohongshu,RedNote,淘宝,天猫,Taobao,Tmall,抖音,Douyin,抖音电商,Douyin E-commerce,TikTok,TikTok Shop",
@@ -285,7 +285,7 @@
     },
     {
       "name": "pxvr-official/1",
-      "stars": 585,
+      "stars": 593,
       "lang": null,
       "url": "https://github.com/pxvr-official/1",
       "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラ",
@@ -305,7 +305,7 @@
   "top_all": [
     {
       "name": "Dujltqzv/Some-Many-Books",
-      "stars": 27326,
+      "stars": 27588,
       "lang": null,
       "url": "https://github.com/Dujltqzv/Some-Many-Books",
       "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
@@ -314,7 +314,7 @@
     },
     {
       "name": "EastWorld/wechat-app-mall",
-      "stars": 21974,
+      "stars": 21979,
       "lang": "JavaScript",
       "url": "https://github.com/EastWorld/wechat-app-mall",
       "desc": "微信小程序商城，微信小程序微店",
@@ -323,7 +323,7 @@
     },
     {
       "name": "crmeb/CRMEB",
-      "stars": 9514,
+      "stars": 9520,
       "lang": "PHP",
       "url": "https://github.com/crmeb/CRMEB",
       "desc": "🔥CRMEB开源商城免费开源多语言商城系统，Tp6框架商城，系统可商用；包含小程序商城、H5商城、公众号商城、PC商城、App，支持分销、拼团、砍价、秒杀、优惠券、积分、会员等级、小程序直播、页面DIY，前后端分离，方便二开，更有详细使用文",
@@ -332,7 +332,7 @@
     },
     {
       "name": "DropsDevopsOrg/ECommerceCrawlers",
-      "stars": 5829,
+      "stars": 5836,
       "lang": "Python",
       "url": "https://github.com/DropsDevopsOrg/ECommerceCrawlers",
       "desc": "实战🐍多种网站、电商数据爬虫🕷。包含🕸：淘宝商品、微信公众号、大众点评、企查查、招聘网站、闲鱼、阿里任务、博客园、微博、百度贴吧、豆瓣电影、包图网、全景网、豆瓣音乐、某省药监局、搜狐新闻、机器学习文本采集、fofa资产采集、汽车之家、国家统",
@@ -341,7 +341,7 @@
     },
     {
       "name": "cirosantilli/x86-bare-metal-examples",
-      "stars": 5492,
+      "stars": 5496,
       "lang": "Assembly",
       "url": "https://github.com/cirosantilli/x86-bare-metal-examples",
       "desc": "Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 and real h",
@@ -350,7 +350,7 @@
     },
     {
       "name": "fecshop/yii2_fecshop",
-      "stars": 5258,
+      "stars": 5255,
       "lang": "PHP",
       "url": "https://github.com/fecshop/yii2_fecshop",
       "desc": "yii2 ( PHP ) fecmall（fecshop） core code used for ecommerce shop 多语言多货币多入口的开源电商 B2C 商城，支持移动端vue, app, html5，微信小程序微店，微信小程序",
@@ -359,7 +359,7 @@
     },
     {
       "name": "cs-lazy-tools/ChatGPT-On-CS",
-      "stars": 4690,
+      "stars": 4717,
       "lang": "TypeScript",
       "url": "https://github.com/cs-lazy-tools/ChatGPT-On-CS",
       "desc": "拼多多、千牛、抖店 AI 客服机器人：自动回复客户咨询、商品答疑、售后申诉处理，支持微信、小红书、京东、抖音、B站、微博等多平台统一接待；可接入 DeepSeek / 通义千问 等大模型，支持自有知识库定制。",
@@ -368,7 +368,7 @@
     },
     {
       "name": "cirosantilli/china-dictatorship",
-      "stars": 3404,
+      "stars": 3418,
       "lang": "HTML",
       "url": "https://github.com/cirosantilli/china-dictatorship",
       "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 ",
@@ -386,7 +386,7 @@
     },
     {
       "name": "gongfuxiang/shopxo",
-      "stars": 3373,
+      "stars": 3375,
       "lang": "JavaScript",
       "url": "https://github.com/gongfuxiang/shopxo",
       "desc": "ShopXO企业级免费开源商城系统，可视化DIY拖拽装修、包含PC、H5、多端小程序(微信+支付宝+百度+头条&抖音+QQ+快手)、APP、多仓库、多商户、多门店、IM客服，进销存遵循MIT开源协议发布、基于ThinkPHP8框架研发",
@@ -395,7 +395,7 @@
     },
     {
       "name": "crmeb/crmeb_java",
-      "stars": 3097,
+      "stars": 3100,
       "lang": "Vue",
       "url": "https://github.com/crmeb/crmeb_java",
       "desc": "Java商城 免费 开源 CRMEB商城JAVA版，SpringBoot + Maven + Swagger + Mybatis Plus + Redis + Uniapp +Vue+elementUI 包含移动端、小程序、PC后台、Api",
@@ -404,7 +404,7 @@
     },
     {
       "name": "iamdarcy/hioshop-miniprogram",
-      "stars": 2635,
+      "stars": 2634,
       "lang": "JavaScript",
       "url": "https://github.com/iamdarcy/hioshop-miniprogram",
       "desc": "微信小程序商城，开源免费商用，海风小店",
@@ -413,7 +413,7 @@
     },
     {
       "name": "tigshop/Tigshop",
-      "stars": 2543,
+      "stars": 2531,
       "lang": "PLpgSQL",
       "url": "https://github.com/tigshop/Tigshop",
       "desc": "🔥🔥🔥100%开源的企业级商城系统源码下载，使用最新前沿技术栈，同时支持java、php版本，基于SpringBoot3+Vue3+Ts，支持H5、微信小程序、公众号、IOS、安卓、鸿蒙等多端，高性能高并发，极易二次开发。标准版支持PC/移",
@@ -422,7 +422,7 @@
     },
     {
       "name": "gege-circle/.github",
-      "stars": 2158,
+      "stars": 2171,
       "lang": null,
       "url": "https://github.com/gege-circle/.github",
       "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for G",
@@ -440,7 +440,7 @@
     },
     {
       "name": "qiutongxue/oba-live-tool",
-      "stars": 1863,
+      "stars": 1877,
       "lang": "TypeScript",
       "url": "https://github.com/qiutongxue/oba-live-tool",
       "desc": "直播带货工具，支持平台：抖音小店、巨量百应、抖音团购、小红书、视频号、快手小店、淘宝",
@@ -449,7 +449,7 @@
     },
     {
       "name": "fushengqian/fuint",
-      "stars": 1817,
+      "stars": 1820,
       "lang": "Java",
       "url": "https://github.com/fushengqian/fuint",
       "desc": "fuint会员营销系统是基于Java开发，集线上商城、线下门店收银管理与会员营销的系统，整合POS收银、二级分销、大转盘抽奖、线上积分商城等营销功能，支持小程序H5商城。具有会员分享奖励、优惠券、预存卡、实体卡、次卡、储值卡、电子券、会员积",
@@ -467,7 +467,7 @@
     },
     {
       "name": "iamdarcy/hioshop-admin",
-      "stars": 908,
+      "stars": 907,
       "lang": "Vue",
       "url": "https://github.com/iamdarcy/hioshop-admin",
       "desc": "海风小店,开源商城,微信小程序商城管理后台,后台管理,VUE",
@@ -476,7 +476,7 @@
     },
     {
       "name": "ruiyong-lee/weapp-vue-eggjs-shop-demo",
-      "stars": 903,
+      "stars": 902,
       "lang": "JavaScript",
       "url": "https://github.com/ruiyong-lee/weapp-vue-eggjs-shop-demo",
       "desc": "商城、商店批发或零售，pc管理端 + 微信小程序 + 后端服务",
@@ -485,7 +485,7 @@
     },
     {
       "name": "iamdarcy/hioshop-server",
-      "stars": 832,
+      "stars": 831,
       "lang": "JavaScript",
       "url": "https://github.com/iamdarcy/hioshop-server",
       "desc": "海风小店，开源商城，微信小程序商城服务器端",
@@ -503,7 +503,7 @@
     },
     {
       "name": "justoneapi/data-api",
-      "stars": 613,
+      "stars": 615,
       "lang": "JavaScript",
       "url": "https://github.com/justoneapi/data-api",
       "desc": "Just One API - 数据接口服务: 接口,小红书,Xiaohongshu,RedNote,淘宝,天猫,Taobao,Tmall,抖音,Douyin,抖音电商,Douyin E-commerce,TikTok,TikTok Shop",
@@ -512,7 +512,7 @@
     },
     {
       "name": "pxvr-official/1",
-      "stars": 585,
+      "stars": 593,
       "lang": null,
       "url": "https://github.com/pxvr-official/1",
       "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラ",
